@@ -1,0 +1,46 @@
+# =====================================================
+# Nombre del estudiante: Cristian Camilo Peña Rincón
+# Grupo: 213022_924
+# Programa: Ingeniería de Sistemas
+# Curso: Fundamentos de Programación
+# Fase 5 - Evaluación Final POA
+# Problema 5
+# =====================================================
+
+# Matriz con los datos:
+# [Nombre, Lunes, Martes, Miércoles, Jueves, Viernes]
+
+recursos = [
+    ["Heyber Marin", 7, 9, 7, 10, 8],
+    ["Marcela Moreno", 6, 9, 6, 7, 8],
+    ["Fernando Peña", 5, 9, 9, 8, 10],
+    ["Carmen Rincón", 6, 8, 8, 5, 6]
+]
+
+# Función para calcular horas y clasificar jornada
+def calcular_jornada(horas):
+    total = sum(horas)
+
+    if total > 40:
+        clasificacion = "Sobretiempo"
+    else:
+        clasificacion = "Horario Estándar"
+
+    return total, clasificacion
+
+
+# Programa principal
+print("===== REPORTE SEMANAL DE HORAS =====\n")
+
+for recurso in recursos:
+
+    nombre = recurso[0]
+    horas = recurso[1:]
+
+    total, clasificacion = calcular_jornada(horas)
+
+    print("Nombre:", nombre)
+    print("Total de horas:", total)
+    print("Clasificación:", clasificacion)
+    print("-----------------------------------")
+    
